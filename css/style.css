@@ -78,10 +78,6 @@ html, body {
 }
 
 /* Buttons */
-.Linkedin,
-.Instagram,
-.Facebook,
-.Github,
 .Email,
 .Phone,
 .About{
@@ -94,11 +90,7 @@ html, body {
   border: none;
   border-radius: 10px;
 }
-
-.Linkedin:hover,
-.Instagram:hover,
-.Facebook:hover,
-.Github:hover,
+/* Buttons hover*/
 .Phone:hover,
 .Email:hover,
 .About:hover{
